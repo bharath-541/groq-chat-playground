@@ -1,5 +1,7 @@
 # Groq Chat Playground
 
+**Live frontend:** [groq-chat-playground.vercel.app](https://groq-chat-playground.vercel.app)
+
 `client/` is the React and Vite frontend. It sends `/api` requests to the Node server. `server/` owns account sessions, SQLite conversation history, and the Groq SDK. Its API key stays in the server environment.
 
 ## Local development

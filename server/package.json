@@ -1,0 +1,24 @@
+{
+  "name": "@groq-playground/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=../.env --env-file-if-exists=.env --watch index.mjs",
+    "start": "node --env-file-if-exists=../.env --env-file-if-exists=.env index.mjs",
+    "start:with-client": "node --env-file-if-exists=../.env --env-file-if-exists=.env index.mjs --serve-client",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.1188.0",
+    "express": "^5.3.0",
+    "groq-sdk": "^1.6.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@smithy/core": "^3.42.0"
+  }
+}

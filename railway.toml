@@ -1,0 +1,7 @@
+[build]
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "HOST=0.0.0.0 TRUST_PROXY=1 npm start"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 60
